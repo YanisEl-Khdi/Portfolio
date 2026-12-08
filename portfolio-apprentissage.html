@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio d'apprentissage | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" >Accueil</a></li>
+        <li><a href="realisations.html" >Réalisations</a></li>
+        <li><a href="portfolio-apprentissage.html" class="active">Portfolio d'apprentissage</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<div class="page-header">
+  <span class="eyebrow">Évaluation Semestre 4 • Référentiel BUT Informatique (Parcours RACDV)</span>
+  <h1>Portfolio d'apprentissage</h1>
+  <p class="lead">
+    Dans le parcours <strong>RACDV</strong> (<em>Réalisation d'Applications : Conception, Développement, Validation</em>), les compétences <strong>Réaliser</strong>, <strong>Optimiser</strong> et <strong>Collaborer</strong> se poursuivent jusqu'au Niveau 3 en 3<sup>e</sup> année. Cette page documente de manière réflexive les <strong>3 compétences qui s'arrêtent au Niveau 2</strong> en fin de BUT 2 : <strong>Administrer</strong>, <strong>Gérer</strong> et <strong>Conduire</strong>.
+  </p>
+
+  <div class="comp-tabs" style="margin-top:1.5rem;">
+    <button class="comp-tab active" data-target="panel-c3">C3 — Administrer (Niveau 2)</button>
+    <button class="comp-tab" data-target="panel-c4">C4 — Gérer (Niveau 2)</button>
+    <button class="comp-tab" data-target="panel-c5">C5 — Conduire (Niveau 2)</button>
+  </div>
+</div>
+
+<!-- COMPÉTENCE 3 : ADMINISTRER -->
+<section id="panel-c3" class="comp-panel">
+  <div class="card" style="margin-bottom:1.5rem;">
+    <span class="eyebrow">Compétence 3 • Niveau 2</span>
+    <h2>Administrer : Déployer des services dans une architecture réseau</h2>
+    <p style="color:var(--text-muted);">
+      Déployer, configurer et sécuriser des applications communicantes et des services réseaux sous environnement Linux.
+    </p>
+    <h3 style="margin-top:1.2rem;font-size:1rem;">Composantes Essentielles (CE) mobilisées :</h3>
+    <div class="ce-list">
+      <div class="ce-item"><strong>CE3.01</strong> — En sécurisant le système d'information (gestion des droits Linux, isolation des configurations sensibles).</div>
+      <div class="ce-item"><strong>CE3.02</strong> — En offrant une qualité de service optimale (gestion des erreurs système et des accès concurrents).</div>
+      <div class="ce-item"><strong>CE3.03</strong> — En appliquant les normes en vigueur et les bonnes pratiques architecturales et de sécurité.</div>
+      <div class="ce-item"><strong>CE3.04</strong> — En assurant la continuité d'activité (nettoyage des ressources IPC sur interception de signaux).</div>
+    </div>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 1 — Concevoir et développer des applications communicantes</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Lors du développement du <a href="projets/serveur-posix.html">client-serveur de fichiers en C sous Linux</a>, j'ai conçu un protocole d'échange complet reposant sur des tubes nommés POSIX (FIFO). Pour permettre à plusieurs clients d'interroger simultanément le serveur sans collision de flux, chaque client crée un tube privé indexé sur son identifiant de processus (<code>PID</code>) et transmet sa requête (<code>GET</code> ou <code>LIST</code>) via le tube public du serveur.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Architecture IPC client-serveur et gestion du protocole dans <a href="projets/serveur-posix.html">la page du projet Client-Serveur POSIX</a>.
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 2 — Utiliser des serveurs et des services réseaux virtualisés</h3>
+      <span class="tag tag-warning">En cours d'acquisition (S3 – S4)</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Dans le cadre de la SAÉ <a href="projets/app-alumni.html">App\Alumni</a> et des travaux pratiques d'administration système, j'ai configuré et utilisé des environnements serveurs sous Linux (serveur web Apache/PHP, serveur de base de données MariaDB) ainsi que des machines virtuelles pour tester le déploiement de l'application dans des conditions proches de la production. Cet apprentissage sera approfondi au Semestre 4 lors des déploiements conteneurisés.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Déploiement de l'environnement PHP 8 / MariaDB sur serveur Linux dans <a href="projets/app-alumni.html">la page du projet App\Alumni</a>.
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 3 — Sécuriser les services et données d'un système</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> J'ai appliqué cette compétence à deux niveaux : au niveau système dans le projet C POSIX en interceptant les signaux (<code>SIGINT</code>, <code>SIGPIPE</code>) via <code>sigaction</code> et en contrôlant systématiquement <code>errno</code> afin d'éviter les plantages ou tubes orphelins ; et au niveau applicatif dans <em>App\Alumni</em> en externalisant les identifiants de connexion dans un fichier <code>.ini</code> exclu du dépôt Git et en restreignant les permissions Linux.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Gestionnaire de signaux <code>sigaction</code> (<a href="projets/serveur-posix.html">Serveur POSIX</a>) et fichier de configuration <code>Conf.php</code> (<a href="projets/app-alumni.html">App\Alumni</a>).
+    </p>
+  </div>
+</section>
+
+<!-- COMPÉTENCE 4 : GÉRER -->
+<section id="panel-c4" class="comp-panel" style="display:none;">
+  <div class="card" style="margin-bottom:1.5rem;">
+    <span class="eyebrow">Compétence 4 • Niveau 2</span>
+    <h2>Gérer : Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité</h2>
+    <p style="color:var(--text-muted);">
+      Concevoir des modèles de données cohérents, assurer l'intégrité et la confidentialité des données, et les exploiter depuis une application.
+    </p>
+    <h3 style="margin-top:1.2rem;font-size:1rem;">Composantes Essentielles (CE) mobilisées :</h3>
+    <div class="ce-list">
+      <div class="ce-item"><strong>CE4.01</strong> — En respectant les réglementations sur le respect de la vie privée et la protection des données personnelles (RGPD, minimisation des données).</div>
+      <div class="ce-item"><strong>CE4.02</strong> — En respectant les enjeux économiques, sociétaux et écologiques du stockage de données (requêtes ciblées, indexation pertinente).</div>
+      <div class="ce-item"><strong>CE4.03</strong> — En s'appuyant sur des bases mathématiques (algèbre relationnelle, formes normales, intégrité référentielle).</div>
+      <div class="ce-item"><strong>CE4.04</strong> — En assurant la cohérence et la qualité des données (contraintes SQL, transactions, validation métier).</div>
+    </div>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 1 — Optimiser les modèles de données de l'entreprise</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Pour la plateforme <a href="projets/app-alumni.html">App\Alumni</a>, j'ai participé à la modélisation relationnelle sous MariaDB en veillant à la normalisation (3NF) pour éviter toute redondance des profils et des parcours. L'ajout de clés étrangères avec règles d'intégrité (<code>ON DELETE CASCADE</code> / <code>RESTRICT</code>) et d'index sur les colonnes de recherche (promotion, nom, rôle) garantit la cohérence des données et la rapidité des requêtes.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Schéma relationnel MariaDB et couche <code>UtilisateurRepository</code> dans <a href="projets/app-alumni.html">la page du projet App\Alumni</a>.
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 2 — Assurer la confidentialité des données (intégrité et sécurité)</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Face aux risques d'injection SQL et d'élévation de privilèges sur une application web gérant des données personnelles d'étudiants, j'ai systématisé l'usage des requêtes préparées PDO, le hachage sécurisé des mots de passe (<code>password_hash</code>) et un contrôle d'accès strict par rôles (<code>utilisateur_normal</code> vs <code>administrateur</code>). Conformément au RGPD, seules les données strictement nécessaires à l'annuaire sont collectées.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Contrôle des rôles dans <code>ControllerUtilisateur.php</code> et requêtes préparées (<a href="projets/app-alumni.html">App\Alumni</a>).
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 3 — Organiser la restitution de données à travers la programmation et la visualisation</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> En Java (JDBC) comme en PHP (PDO), j'ai structuré l'accès aux données via le patron de conception <em>Repository / DataObject</em> : les enregistrements issus de MariaDB sont hydratés en objets métier typés avant d'être restitués dans des vues HTML/Bulma structurées (fiches profils, tableaux de bord administrateur, filtres de recherche).
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Hydratation des entités <code>Utilisateur</code> et vues Bulma CSS (<a href="projets/app-alumni.html">App\Alumni</a>).
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 4 — Manipuler des données hétérogènes</h3>
+      <span class="tag tag-warning">En cours d'acquisition (S3 – S4)</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Au cours de mes projets, j'ai manipulé des sources de données variées : tables relationnelles SQL (MariaDB), fichiers de configuration structurés (<code>.ini</code>, <code>composer.json</code>, <code>pom.xml</code>) et flux binaires/textuels sur des tubes POSIX. Au Semestre 4, je consoliderai cet apprentissage avec l'exploitation de bases NoSQL et d'API JSON/REST.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Parsing de configuration <code>.ini</code> (<a href="projets/app-alumni.html">App\Alumni</a>) et flux octets POSIX (<a href="projets/serveur-posix.html">Serveur POSIX</a>).
+    </p>
+  </div>
+</section>
+
+<!-- COMPÉTENCE 5 : CONDUIRE -->
+<section id="panel-c5" class="comp-panel" style="display:none;">
+  <div class="card" style="margin-bottom:1.5rem;">
+    <span class="eyebrow">Compétence 5 • Niveau 2</span>
+    <h2>Conduire : Appliquer une démarche de suivi de projet en fonction des besoins métiers des clients et des utilisateurs</h2>
+    <p style="color:var(--text-muted);">
+      Analyser les besoins, évaluer la faisabilité et piloter l'avancement d'un projet informatique en lien avec les attentes utilisateurs.
+    </p>
+    <h3 style="margin-top:1.2rem;font-size:1rem;">Composantes Essentielles (CE) mobilisées :</h3>
+    <div class="ce-list">
+      <div class="ce-item"><strong>CE5.01</strong> — En communiquant efficacement avec les différents acteurs d'un projet (client/tuteur, membres de l'équipe).</div>
+      <div class="ce-item"><strong>CE5.02</strong> — En respectant les règles juridiques et les normes en vigueur (conformité RGPD, licences open-source).</div>
+      <div class="ce-item"><strong>CE5.03</strong> — En sensibilisant à une gestion éthique, responsable, durable et interculturelle (sobriété numérique, accessibilité).</div>
+      <div class="ce-item"><strong>CE5.04</strong> — En adoptant une démarche proactive, créative et critique (rétrospectives de sprint, amélioration continue).</div>
+    </div>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 1 — Identifier les processus présents dans une organisation en vue d'améliorer les systèmes d'information</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Lors de l'étude préalable de la SAÉ <a href="projets/app-alumni.html">App\Alumni</a>, nous avons modélisé les processus existants de suivi des anciens étudiants (inscription, validation par l'administration, mise à jour des parcours) afin d'identifier les tâches manuelles chronophages et de proposer un workflow numérique centralisé et traçable.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Analyse des rôles et flux de validation dans <a href="projets/app-alumni.html">la page du projet App\Alumni</a>.
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 2 — Formaliser les besoins du client et de l'utilisateur</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> J'ai traduit les attentes du cahier des charges en <em>User Stories</em> claires assorties de critères d'acceptation précis, aussi bien pour l'application <em>App\Alumni</em> (parcours utilisateur selon le rôle) que pour ce <a href="projets/portfolio-web.html">portfolio web</a> (formalisation des critères de la grille d'évaluation PPP et des attentes des recruteurs).
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Cahier des charges fonctionnel et architecture des pages (<a href="projets/portfolio-web.html">Portfolio Web</a> & <a href="projets/app-alumni.html">App\Alumni</a>).
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 3 — Identifier les critères de faisabilité d'un projet informatique</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Avant chaque développement, nous avons évalué la faisabilité technique et temporelle : choix d'une architecture PHP 8 sans framework lourd pour <em>App\Alumni</em> afin de maîtriser le délai du semestre tout en garantissant la testabilité PHPUnit, ou choix d'un site statique HTML/CSS/JS pur pour ce portfolio afin d'assurer un hébergement immédiat et pérenne sur GitHub Pages.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Justifications des choix d'architecture dans <a href="projets/app-alumni.html">App\Alumni</a> et <a href="projets/portfolio-web.html">Portfolio Web</a>.
+    </p>
+  </div>
+
+  <div class="ac-card">
+    <div class="ac-header">
+      <h3>AC 4 — Définir et mettre en œuvre une démarche de suivi de projet</h3>
+      <span class="tag tag-success">Acquis • Validé en S3</span>
+    </div>
+    <p>
+      <strong>Argumentation réflexive :</strong> Au sein de notre équipe de 6 étudiants sur <em>App\Alumni</em>, nous avons mis en place un suivi agile rythmé par des sprints, un tableau Kanban des tâches, des revues de code systématiques sur Git et des rétrospectives permettant d'ajuster notre vélocité et de livrer chaque incrément fonctionnel dans les délais.
+    </p>
+    <p style="margin-top:0.6rem;">
+      <strong>Trace associée :</strong> Organisation Scrum et workflow Git décrits dans <a href="projets/app-alumni.html">la page du projet App\Alumni</a>.
+    </p>
+  </div>
+</section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

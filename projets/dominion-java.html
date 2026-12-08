@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeu de plateau Dominion & Extension | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../realisations.html" class="active">Réalisations</a></li>
+        <li><a href="../portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="../contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<nav class="breadcrumb">
+  <a href="../index.html">Accueil</a> ›
+  <a href="../realisations.html">Réalisations</a> ›
+  <span>Jeu de plateau Dominion & Extension</span>
+</nav>
+
+<div class="page-header">
+  <span class="eyebrow">SAÉ Semestre 2 • Développement Orienté Objet & IHM</span>
+  <h1>Jeu de plateau Dominion & Extension</h1>
+  <div class="meta-strip">
+    <div class="meta-box">
+      <div class="meta-label">Cadre</div>
+      <div class="meta-value">Commande académique (SAÉ S2)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Organisation</div>
+      <div class="meta-value">Binôme (2 étudiants)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Durée / Période</div>
+      <div class="meta-value">8 semaines (Printemps BUT 1)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Technologies</div>
+      <div class="meta-value">Java, JavaFX, JUnit 5, Maven</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>1. Contexte & Contraintes du projet</h2>
+    <p>Ce projet consistait à développer une version numérique complète du jeu de cartes Dominion ainsi qu'une de ses extensions. La contrainte majeure résidait dans le respect rigoureux de centaines de règles d'interaction entre cartes (actions, trésors, victoires, réactions en chaîne) et la livraison d'une interface graphique ergonomique en JavaFX.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Méthodes de travail & Résultats</h2>
+    <p>Nous avons adopté une démarche Test-Driven Development (TDD) : chaque mécanique de jeu et chaque effet de carte était d'abord formalisé sous forme de tests unitaires JUnit 5 avant d'être implémenté. Une fois le moteur validé à 100 % par la suite de tests, nous avons connecté l'interface graphique JavaFX via le patron Observateur / Properties.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>3. Trace & Preuve de réalisation commentée</h2>
+  <p style="color:var(--text-muted);">Extrait d'architecture moteur / IHM et validation par tests unitaires JUnit 5 :</p>
+  <div class="proof-box">
+    <pre class="diagram-pre">[JavaFX View (Plateau, Main, Défausse)]
+         │  Bindings & Événements utilisateur
+         ▼
+[Moteur de Jeu : Jeu.java / Joueur.java]
+         │  Polymorphisme & Machine à états (Phase Action -> Achat -> Ajustement)
+         ▼
+[Hiérarchie Carte (Action, Tresor, Victoire, Reaction)]
+         ▲
+         │  Vérification automatisée (TDD)
+[Suite JUnit 5 : +120 tests unitaires couvrant les cas limites d'extensions]</pre>
+    <p style="margin-top:0.75rem;"><strong>Analyse de la trace :</strong> L'utilisation du polymorphisme sur la hiérarchie des cartes a permis d'ajouter l'extension sans modifier le cœur de la boucle de tour. La couverture par plus de 120 tests JUnit a garanti l'absence de régression lors de l'ajout de cartes complexes.</p>
+  </div>
+</section>
+
+<div class="section-block grid-2">
+  <section class="card">
+    <h2>4. Ma contribution personnelle</h2>
+    <p>En binôme, j'ai conçu l'architecture objet des piles de cartes (pioche, main, défausse, rebut) et de la machine à états des tours de jeu, implémenté les effets des cartes de l'extension, rédigé la majorité des tests unitaires JUnit 5 en TDD et participé au binding dynamique de l'interface JavaFX.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Apprentissages techniques & humains</h2>
+    <p><strong>Plan technique :</strong> Conception orientée objet avancée (héritage, polymorphisme, patrons de conception Observateur et État), pratique rigoureuse du TDD avec JUnit 5, gestion de projet Maven et développement d'IHM réactives en JavaFX.</p>
+    <p style="margin-top:0.8rem;"><strong>Plan humain :</strong> Travail en binôme intensif (pair programming), partage clair des responsabilités entre logique métier et interface graphique, et capacité à diagnostiquer méthodiquement des cas limites complexes.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>6. Compétences du BUT travaillées</h2>
+  <ul style="padding-left:1.3rem;display:flex;flex-direction:column;gap:0.6rem;margin-top:0.6rem;">
+    <li><strong>C1 — Réaliser (Niveau 2)</strong> — Conception orientée objet modulaire, ergonomie de l'interface JavaFX (AC2) et validation par tests TDD (AC4).</li><li><strong>C2 — Optimiser (Niveau 2)</strong> — Choix des structures de données adaptées aux piles de cartes et algorithmes de résolution d'effets récursifs (AC1, AC2).</li>
+  </ul>
+</section>
+
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2.5rem;">
+  <a href="app-alumni.html" class="btn btn-outline">← Projet précédent : App\Alumni</a>
+  <a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+  <a href="serveur-posix.html" class="btn btn-primary">Projet suivant : Serveur POSIX →</a>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../realisations.html">Réalisations</a>
+        <a href="../portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Web App\Alumni | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../realisations.html" class="active">Réalisations</a></li>
+        <li><a href="../portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="../contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<nav class="breadcrumb">
+  <a href="../index.html">Accueil</a> ›
+  <a href="../realisations.html">Réalisations</a> ›
+  <span>Application Web App\Alumni</span>
+</nav>
+
+<div class="page-header">
+  <span class="eyebrow">SAÉ Semestre 3 • Projet Académique en Équipe</span>
+  <h1>Application Web App\Alumni</h1>
+  <div class="meta-strip">
+    <div class="meta-box">
+      <div class="meta-label">Cadre</div>
+      <div class="meta-value">Commande académique (SAÉ S3)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Organisation</div>
+      <div class="meta-value">Équipe Scrum de 6 étudiants</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Durée / Période</div>
+      <div class="meta-value">Septembre – Décembre (Semestre 3)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Technologies</div>
+      <div class="meta-value">PHP 8, MariaDB, Bulma, PHPUnit</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>1. Contexte & Contraintes du projet</h2>
+    <p>L'objectif de cette SAÉ était de concevoir et développer une application web de gestion d'un réseau d'anciens étudiants (Alumni) pour un établissement d'enseignement supérieur. Les contraintes imposaient une architecture MVC propre en PHP natif (sans framework lourd) avec autoloading PSR-4 via Composer, une base de données relationnelle MariaDB normalisée, une gestion sécurisée des droits d'accès selon les profils (visiteur, utilisateur_normal, administrateur) et une suite de tests automatisés.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Méthodes de travail & Résultats</h2>
+    <p>Nous avons organisé le projet selon la méthode agile Scrum avec des sprints de deux semaines, un backlog priorisé, des revues de code systématiques via Merge Requests sur Git et un fichier de configuration modèle (.ini) pour isoler les identifiants sensibles. L'application livrée permet l'inscription, la modération par les administrateurs, la recherche multicritère dans l'annuaire et la mise à jour des parcours professionnels.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>3. Trace & Preuve de réalisation commentée</h2>
+  <p style="color:var(--text-muted);">Extrait d'architecture PSR-4, contrôle d'accès par rôle et schéma relationnel MariaDB :</p>
+  <div class="proof-box">
+    <pre class="diagram-pre">src/
+ ├── Config/Conf.php            # Lecture sécurisée config.ini (PDO MariaDB)
+ ├── Controller/
+ │    └── ControllerUtilisateur.php  # Vérification des rôles (administrateur / utilisateur_normal)
+ ├── Model/
+ │    ├── DataObject/Utilisateur.php # Entité métier typée (PHP 8)
+ │    └── Repository/UtilisateurRepository.php # Requêtes préparées PDO (anti-injection SQL)
+ └── View/                      # Templates Bulma CSS responsives
+tests/
+ └── UtilisateurRepositoryTest.php   # Tests unitaires PHPUnit (CRUD & contraintes d'intégrité)</pre>
+    <p style="margin-top:0.75rem;"><strong>Analyse de la trace :</strong> Cette arborescence illustre la séparation stricte des responsabilités (MVC) et la sécurisation de la couche d'accès aux données : toutes les requêtes SQL passent par des instructions préparées PDO et les actions sensibles vérifient le rôle stocké en session avant exécution.</p>
+  </div>
+</section>
+
+<div class="section-block grid-2">
+  <section class="card">
+    <h2>4. Ma contribution personnelle</h2>
+    <p>Au sein de l'équipe de 6 développeurs, j'ai pris en charge la conception du modèle relationnel MariaDB (tables utilisateur, rôles et contraintes d'intégrité référentielle), l'implémentation du dépôt UtilisateurRepository avec requêtes préparées PDO, la gestion des sessions et permissions par rôle, ainsi que l'écriture des tests unitaires sous PHPUnit.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Apprentissages techniques & humains</h2>
+    <p><strong>Plan technique :</strong> Maîtrise de l'architecture PHP orientée objet moderne (namespaces PSR-4, Composer), sécurisation contre les failles SQL et XSS, gestion de configurations d'environnement (.ini ignorés par Git) et tests automatisés avec PHPUnit.</p>
+    <p style="margin-top:0.8rem;"><strong>Plan humain :</strong> Coordination au sein d'une équipe de 6 personnes : résolution de conflits Git, rédaction de revues de code constructives, répartition équitable des user stories et communication régulière lors des points d'avancement Scrum.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>6. Compétences du BUT travaillées</h2>
+  <ul style="padding-left:1.3rem;display:flex;flex-direction:column;gap:0.6rem;margin-top:0.6rem;">
+    <li><strong>C1 — Réaliser (Niveau 2)</strong> — Élaboration des spécifications, architecture MVC propre (AC1, AC3) et validation par tests PHPUnit (AC4).</li><li><strong>C4 — Gérer (Niveau 2)</strong> — Modélisation et optimisation de la base MariaDB (AC1) et sécurisation des données utilisateurs par requêtes préparées et gestion des rôles (AC2).</li><li><strong>C5 — Conduire (Niveau 2)</strong> — Suivi de projet en méthodologie Scrum avec recueil et priorisation des besoins métiers (AC2, AC4).</li><li><strong>C6 — Collaborer (Niveau 2)</strong> — Intégration dans une équipe pluridisciplinaire de 6 développeurs avec Git et compte-rendus de sprint (AC2, AC4).</li>
+  </ul>
+</section>
+
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2.5rem;">
+  <a href="portfolio-web.html" class="btn btn-outline">← Projet précédent : Portfolio Web</a>
+  <a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+  <a href="dominion-java.html" class="btn btn-primary">Projet suivant : Dominion Java →</a>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../realisations.html">Réalisations</a>
+        <a href="../portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

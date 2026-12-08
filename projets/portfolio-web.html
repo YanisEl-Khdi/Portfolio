@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Portfolio Web Multi-Pages (PPP) | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../realisations.html" class="active">Réalisations</a></li>
+        <li><a href="../portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="../contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<nav class="breadcrumb">
+  <a href="../index.html">Accueil</a> ›
+  <a href="../realisations.html">Réalisations</a> ›
+  <span>Site Portfolio Web Multi-Pages (PPP)</span>
+</nav>
+
+<div class="page-header">
+  <span class="eyebrow">Projet Personnel & Professionnel • Semestres 3 & 4</span>
+  <h1>Site Portfolio Web Multi-Pages (PPP)</h1>
+  <div class="meta-strip">
+    <div class="meta-box">
+      <div class="meta-label">Cadre</div>
+      <div class="meta-value">Cours de PPP — BUT 2 (IUT Montpellier-Sète)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Organisation</div>
+      <div class="meta-value">Individuel</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Durée / Période</div>
+      <div class="meta-value">Semestre 3 & Semestre 4</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Technologies</div>
+      <div class="meta-value">HTML5, CSS3, JavaScript Vanilla</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>1. Contexte & Contraintes du projet</h2>
+    <p>Dans le cadre du Projet Personnel et Professionnel (PPP) du BUT Informatique, il s'agit de concevoir un site web accessible en ligne répondant à deux objectifs : valoriser mon profil auprès des entreprises pour décrocher une alternance (S3) et justifier de manière réflexive l'acquisition des compétences du référentiel RACDV (S4).</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Méthodes de travail & Résultats</h2>
+    <p>J'ai choisi de coder le site entièrement à la main (HTML5 sémantique, CSS3 avec variables personnalisées pour le thème sombre/clair et JavaScript ES6) afin de maîtriser l'architecture multi-pages, l'ergonomie de navigation et la rapidité de chargement, en vue d'un hébergement statique sur GitHub Pages.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>3. Trace & Preuve de réalisation commentée</h2>
+  <p style="color:var(--text-muted);">Architecture multi-pages du site déployable sur GitHub Pages :</p>
+  <div class="proof-box">
+    <pre class="diagram-pre">portfolio-yanis/
+ ├── index.html                      # Accueil : présentation, parcours, projet pro & CV PDF
+ ├── realisations.html               # Catalogue filtrable des réalisations BUT 1 & BUT 2
+ ├── portfolio-apprentissage.html    # Analyse réflexive des 3 compétences Niveau 2 (RACDV)
+ ├── contact.html                    # Coordonnées, réseaux pro et formulaire de contact
+ ├── projets/                        # 1 page web dédiée par réalisation (4 pages)
+ │    ├── app-alumni.html
+ │    ├── dominion-java.html
+ │    ├── serveur-posix.html
+ │    └── portfolio-web.html
+ └── assets/                         # CSS modulaire, JS interactif et CV PDF</pre>
+    <p style="margin-top:0.75rem;"><strong>Analyse de la trace :</strong> Cette organisation sépare clairement la valorisation professionnelle (accueil, réalisations détaillées, contact) de la démarche réflexive académique (portfolio d'apprentissage), tout en offrant une navigation cohérente sur ordinateur et mobile.</p>
+  </div>
+</section>
+
+<div class="section-block grid-2">
+  <section class="card">
+    <h2>4. Ma contribution personnelle</h2>
+    <p>Projet réalisé intégralement en autonomie : rédaction du contenu réflexif, structuration sémantique HTML5, design responsive CSS3, génération du CV PDF et mise en cohérence avec le référentiel national du BUT Informatique.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Apprentissages techniques & humains</h2>
+    <p><strong>Plan technique :</strong> Architecture d'un site web statique multi-pages maintenable, design responsive sans dépendance externe, bonnes pratiques d'accessibilité (contraste, navigation clavier) et déploiement statique.</p>
+    <p style="margin-top:0.8rem;"><strong>Plan humain :</strong> Prise de recul critique sur mon parcours de formation, capacité à synthétiser mes compétences techniques pour un recruteur et formalisation claire de mon projet professionnel.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>6. Compétences du BUT travaillées</h2>
+  <ul style="padding-left:1.3rem;display:flex;flex-direction:column;gap:0.6rem;margin-top:0.6rem;">
+    <li><strong>C1 — Réaliser (Niveau 2)</strong> — Application des principes d'accessibilité et d'ergonomie web (AC2) et structuration propre du code front-end (AC3).</li><li><strong>C5 — Conduire (Niveau 2)</strong> — Formalisation des besoins (grille d'évaluation PPP et attentes recruteurs) et conduite autonome du projet (AC2, AC4).</li><li><strong>C6 — Collaborer (Niveau 2)</strong> — Communication professionnelle et mise en valeur de mon identité numérique (LinkedIn, GitHub) (AC4).</li>
+  </ul>
+</section>
+
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2.5rem;">
+  <a href="serveur-posix.html" class="btn btn-outline">← Projet précédent : Serveur POSIX</a>
+  <a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+  <a href="app-alumni.html" class="btn btn-primary">Projet suivant : App\Alumni →</a>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../realisations.html">Réalisations</a>
+        <a href="../portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

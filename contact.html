@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" >Accueil</a></li>
+        <li><a href="realisations.html" >Réalisations</a></li>
+        <li><a href="portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<div class="page-header">
+  <span class="eyebrow">Échanger & Collaborer</span>
+  <h1>Contact & Réseaux Professionnels</h1>
+  <p class="lead">
+    Vous recherchez un étudiant motivé en <strong>alternance développement logiciel / full-stack</strong> ou souhaitez échanger autour de mes projets ? Retrouvez mes coordonnées directes, mes profils professionnels et un formulaire de contact.
+  </p>
+</div>
+
+<div class="grid-2">
+  <!-- Coordonnées & Réseaux pro -->
+  <div style="display:flex;flex-direction:column;gap:1.5rem;">
+    <section class="card">
+      <h2>Mes Coordonnées</h2>
+      <ul style="list-style:none;display:flex;flex-direction:column;gap:0.9rem;margin-top:1rem;">
+        <li><strong>📍 Localisation :</strong> Montpellier (34) — Mobilité Occitanie / Télétravail hybride</li>
+        <li><strong>🎓 Établissement :</strong> IUT de Montpellier-Sète — BUT Informatique (RACDV)</li>
+        <li><strong>✉️ Email universitaire / pro :</strong> <a href="mailto:yanis.dev@etu.umontpellier.fr">yanis.dev@etu.umontpellier.fr</a></li>
+        <li><strong>📄 Curriculum Vitae :</strong> <a href="assets/docs/CV_Yanis_BUT_Info.pdf" download>Télécharger mon CV à jour (PDF)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Profils Professionnels & Dépôts de Code</h2>
+      <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:1rem;">
+        Retrouvez mes dépôts Git, mes contributions techniques et mon activité professionnelle :
+      </p>
+      <div style="display:flex;flex-direction:column;gap:0.8rem;">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn btn-outline" style="justify-content:space-between;">
+          <span>💼 <strong>LinkedIn</strong> — Profil complet & veille développement logiciel</span>
+          <span>↗</span>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline" style="justify-content:space-between;">
+          <span>🐙 <strong>GitHub</strong> — Projets Java, C POSIX, PHP & Portfolio</span>
+          <span>↗</span>
+        </a>
+        <a href="https://gitlab.umontpellier.fr" target="_blank" rel="noopener" class="btn btn-outline" style="justify-content:space-between;">
+          <span>🦊 <strong>GitLab IUT</strong> — Dépôts académiques & SAÉ en équipe</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Formulaire de contact -->
+  <section class="card">
+    <h2>M'envoyer un message</h2>
+    <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:1.2rem;">
+      Une proposition d'alternance, de stage ou une question sur mes réalisations ? Remplissez ce formulaire :
+    </p>
+    <form id="contact-form">
+      <div class="form-group">
+        <label for="nom">Nom / Entreprise *</label>
+        <input type="text" id="nom" name="nom" placeholder="Ex. Camille Martin — Entreprise Tech" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Adresse email *</label>
+        <input type="email" id="email" name="email" placeholder="camille.martin@entreprise.fr" required>
+      </div>
+      <div class="form-group">
+        <label for="sujet">Objet de votre message *</label>
+        <select id="sujet" name="sujet" required>
+          <option value="alternance">Proposition d'alternance (Développeur)</option>
+          <option value="stage">Proposition de stage</option>
+          <option value="projet">Question sur une réalisation / un projet</option>
+          <option value="autre">Autre prise de contact</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Bonjour Yanis, nous avons consulté votre portfolio..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Envoyer le message ✉️</button>
+      <div id="form-success" class="alert-success">
+        ✅ Merci ! Votre message a bien été pris en compte. Je vous répondrai dans les plus brefs délais.
+      </div>
+    </form>
+  </section>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

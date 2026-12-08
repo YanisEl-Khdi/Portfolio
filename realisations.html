@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réalisations | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" >Accueil</a></li>
+        <li><a href="realisations.html" class="active">Réalisations</a></li>
+        <li><a href="portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<div class="page-header">
+  <span class="eyebrow">Mes Productions Informatiques (BUT 1 & BUT 2)</span>
+  <h1>Mes Réalisations</h1>
+  <p class="lead">
+    Conformément à la démarche réflexive du BUT Informatique, chaque projet ci-dessous dispose de sa <strong>page dédiée</strong> détaillant le contexte, la méthodologie, ma contribution personnelle, les preuves commentées et les compétences mobilisées.
+  </p>
+  <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1.4rem;">
+    <button class="btn btn-primary" data-filter="all">Tous les projets (4)</button>
+    <button class="btn btn-outline" data-filter="academique">Académiques (SAÉ)</button>
+    <button class="btn btn-outline" data-filter="personnel">Personnel</button>
+    <button class="btn btn-outline" data-filter="equipe">En équipe</button>
+  </div>
+</div>
+
+<div class="grid-2">
+  <!-- Projet 1 -->
+  <article class="card" data-category="academique equipe">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+      <span class="tag tag-accent">SAÉ S3 • Projet Académique</span>
+      <span class="tag">Équipe Scrum (6 étudiants)</span>
+    </div>
+    <h2 style="margin-top:0.8rem;">Application Web App\Alumni</h2>
+    <p style="color:var(--text-muted);">
+      Plateforme web dynamique de mise en relation des anciens étudiants (alumni) de l'IUT avec gestion fine des rôles (administrateur, utilisateur normal), annuaire et base de données relationnelle MariaDB.
+    </p>
+    <div class="tags">
+      <span class="tag">PHP 8 (PSR-4)</span>
+      <span class="tag">MariaDB / SQL</span>
+      <span class="tag">Bulma CSS</span>
+      <span class="tag">PHPUnit</span>
+      <span class="tag">Git / Scrum</span>
+    </div>
+    <div style="margin-top:1.2rem;">
+      <a href="projets/app-alumni.html" class="btn btn-primary">Consulter l'analyse complète →</a>
+    </div>
+  </article>
+
+  <!-- Projet 2 -->
+  <article class="card" data-category="academique equipe">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+      <span class="tag tag-accent">SAÉ S2 • Projet Académique</span>
+      <span class="tag">Binôme (2 étudiants)</span>
+    </div>
+    <h2 style="margin-top:0.8rem;">Jeu Dominion & Extension en Java</h2>
+    <p style="color:var(--text-muted);">
+      Implémentation numérique complète du jeu de deck-building <em>Dominion</em> et d'une extension : moteur de règles, résolution des effets de cartes, suite de tests unitaires JUnit (TDD) et interface graphique JavaFX.
+    </p>
+    <div class="tags">
+      <span class="tag">Java / OOP</span>
+      <span class="tag">JavaFX</span>
+      <span class="tag">JUnit 5 (TDD)</span>
+      <span class="tag">Maven</span>
+    </div>
+    <div style="margin-top:1.2rem;">
+      <a href="projets/dominion-java.html" class="btn btn-primary">Consulter l'analyse complète →</a>
+    </div>
+  </article>
+
+  <!-- Projet 3 -->
+  <article class="card" data-category="academique">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+      <span class="tag tag-accent">Projet Système S3 • Académique</span>
+      <span class="tag">Binôme / Individuel</span>
+    </div>
+    <h2 style="margin-top:0.8rem;">Client-Serveur de fichiers POSIX (C)</h2>
+    <p style="color:var(--text-muted);">
+      Architecture client-serveur sous Linux communiquant via des tubes nommés (FIFO POSIX), supportant les commandes concurrentes <code>GET</code> et <code>LIST</code> ainsi que la capture sécurisée des signaux système.
+    </p>
+    <div class="tags">
+      <span class="tag">Langage C</span>
+      <span class="tag">Pipes POSIX (FIFO)</span>
+      <span class="tag">Signaux UNIX</span>
+      <span class="tag">Linux</span>
+    </div>
+    <div style="margin-top:1.2rem;">
+      <a href="projets/serveur-posix.html" class="btn btn-primary">Consulter l'analyse complète →</a>
+    </div>
+  </article>
+
+  <!-- Projet 4 -->
+  <article class="card" data-category="personnel academique">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+      <span class="tag tag-success">Projet Personnel & PPP</span>
+      <span class="tag">Individuel</span>
+    </div>
+    <h2 style="margin-top:0.8rem;">Site Portfolio Web Multi-Pages</h2>
+    <p style="color:var(--text-muted);">
+      Conception et développement à la main d'un site web statique multi-pages destiné à valoriser mon profil auprès des recruteurs et à documenter l'acquisition de mes compétences du BUT 2.
+    </p>
+    <div class="tags">
+      <span class="tag">HTML5 Sémantique</span>
+      <span class="tag">CSS3 Responsive</span>
+      <span class="tag">JavaScript ES6</span>
+      <span class="tag">Accessibilité</span>
+    </div>
+    <div style="margin-top:1.2rem;">
+      <a href="projets/portfolio-web.html" class="btn btn-primary">Consulter l'analyse complète →</a>
+    </div>
+  </article>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client-Serveur de transfert de fichiers POSIX | Yanis — Portfolio BUT Informatique</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">BUT 2</span>
+        <span>Yanis<span style="color:var(--primary)">.dev</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../realisations.html" class="active">Réalisations</a></li>
+        <li><a href="../portfolio-apprentissage.html" >Portfolio d'apprentissage</a></li>
+        <li><a href="../contact.html" >Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../assets/docs/CV_Yanis_BUT_Info.pdf" download class="btn btn-outline" style="padding:0.45rem 0.85rem;font-size:0.85rem;">📄 CV PDF</a>
+        <button id="theme-toggle" class="btn-icon" aria-label="Changer le thème" title="Changer le thème">☀️</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+<nav class="breadcrumb">
+  <a href="../index.html">Accueil</a> ›
+  <a href="../realisations.html">Réalisations</a> ›
+  <span>Client-Serveur de transfert de fichiers POSIX</span>
+</nav>
+
+<div class="page-header">
+  <span class="eyebrow">Projet Système Semestre 3 • Programmation C sous Linux</span>
+  <h1>Client-Serveur de transfert de fichiers POSIX</h1>
+  <div class="meta-strip">
+    <div class="meta-box">
+      <div class="meta-label">Cadre</div>
+      <div class="meta-value">Travail pratique évalué (Système S3)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Organisation</div>
+      <div class="meta-value">Binôme</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Durée / Période</div>
+      <div class="meta-value">4 semaines (Automne BUT 2)</div>
+    </div>
+    <div class="meta-box">
+      <div class="meta-label">Technologies</div>
+      <div class="meta-value">C (ISO C11), POSIX FIFO, Signaux UNIX</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>1. Contexte & Contraintes du projet</h2>
+    <p>Développement sous Linux d'une application client-serveur permettant à plusieurs clients d'interroger un serveur central pour lister les fichiers disponibles (commande LIST) et télécharger leur contenu (commande GET) uniquement via les primitives système POSIX (tubes nommés FIFO, appels système read/write/open et gestion des signaux), sans bibliothèque réseau haut niveau.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Méthodes de travail & Résultats</h2>
+    <p>Nous avons défini un protocole applicatif structuré transitant sur un tube nommé public pour les requêtes initiales et des tubes nommés privés créés dynamiquement par chaque client (identifiés par leur PID) pour recevoir les réponses sans collision. Les signaux SIGINT et SIGPIPE ont été interceptés proprement via sigaction afin de nettoyer les tubes nommés avant l'arrêt du serveur.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>3. Trace & Preuve de réalisation commentée</h2>
+  <p style="color:var(--text-muted);">Protocole de communication inter-processus (IPC) via tubes nommés POSIX :</p>
+  <div class="proof-box">
+    <pre class="diagram-pre">Client (PID 4812)                         Serveur Central
+  │                                            │
+  ├── mkfifo("/tmp/fifo_cli_4812")             │
+  ├── write(fifo_serveur, "GET rapport.pdf") ─►│
+  │                                            ├── open("rapport.pdf", O_RDONLY)
+  │◄── write(fifo_cli_4812, flux_octets) ──────┤
+  ├── close() & unlink("/tmp/fifo_cli_4812")   │ (sigaction SIGINT -> nettoyage FIFO)</pre>
+    <p style="margin-top:0.75rem;"><strong>Analyse de la trace :</strong> Ce diagramme d'échange montre comment l'isolation des flux de retour par PID évite toute concurrence d'accès lors de requêtes simultanées, tandis que l'analyse systématique de errno assure la robustesse face aux fichiers inexistants ou aux déconnexions brutales.</p>
+  </div>
+</section>
+
+<div class="section-block grid-2">
+  <section class="card">
+    <h2>4. Ma contribution personnelle</h2>
+    <p>J'ai conçu le protocole d'échange binaire/texte entre client et serveur, implémenté la gestion des descripteurs de fichiers et des erreurs système (errno), ainsi que le gestionnaire de signaux POSIX (sigaction) garantissant la suppression propre des ressources IPC à l'extinction.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Apprentissages techniques & humains</h2>
+    <p><strong>Plan technique :</strong> Compréhension approfondie des appels système Linux/POSIX, programmation concurrente multi-processus, gestion fine de la mémoire en C, manipulation des descripteurs de fichiers et traitement asynchrone des signaux.</p>
+    <p style="margin-top:0.8rem;"><strong>Plan humain :</strong> Rigueur dans le débogage bas niveau (strace, gdb, valgrind) et rédaction d'une documentation technique claire sur le protocole d'échange pour faciliter l'intégration avec mon binôme.</p>
+  </section>
+</div>
+
+<section class="section-block card">
+  <h2>6. Compétences du BUT travaillées</h2>
+  <ul style="padding-left:1.3rem;display:flex;flex-direction:column;gap:0.6rem;margin-top:0.6rem;">
+    <li><strong>C3 — Administrer (Niveau 2)</strong> — Conception d'une application communicante sous Linux (AC1) et sécurisation des échanges inter-processus et de la continuité de service (AC3).</li><li><strong>C1 — Réaliser (Niveau 2)</strong> — Respect strict des contraintes système et qualité du code C sans fuite mémoire (AC3, AC4).</li>
+  </ul>
+</section>
+
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:2.5rem;">
+  <a href="dominion-java.html" class="btn btn-outline">← Projet précédent : Dominion Java</a>
+  <a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+  <a href="portfolio-web.html" class="btn btn-primary">Projet suivant : Portfolio Web →</a>
+</div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Yanis</strong> — Étudiant en BUT Informatique (Parcours RACDV) • IUT de Montpellier-Sète
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Accueil</a>
+        <a href="../realisations.html">Réalisations</a>
+        <a href="../portfolio-apprentissage.html">Portfolio d'apprentissage</a>
+        <a href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
