@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Alumni | Yanis — Portfolio BUT Informatique</title>
+		<link rel="stylesheet" href="../assets/css/style.css">
+	</head>
+
+	<body>
+		<div id="header-container"></div>
+
+		<main>
+			<div class="container">
+				<nav class="breadcrumb">
+					<a href="../index.html">Accueil</a> ›
+					<a href="../realisations.html">Réalisations</a> ›
+					<span>Alumni</span>
+				</nav>
+
+				<div class="page-header">
+					<span class="eyebrow">SAÉ Semestre 3 • Projet Académique en Équipe Agile</span>
+					<h1>Application Web App\Alumni</h1>
+					<div class="meta-strip">
+						<div class="meta-box">
+							<div class="meta-label">Cadre</div>
+							<div class="meta-value">SAÉ S3 (IUT Montpellier-Sète)</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Organisation</div>
+							<div class="meta-value">Équipe Scrum de 6 étudiants</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Durée / Période</div>
+							<div class="meta-value">Semestre 3 (BUT 2)</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Technologies</div>
+							<div class="meta-value">PHP, MariaDB, PHPUnit, Git</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="grid-2">
+					<section class="card">
+						<h2>1. Contexte &amp; contraintes du projet</h2>
+						<p>
+							Conception et développement d'une application web dynamique destinée à gérer un réseau
+							d'anciens étudiants (Alumni) avec gestion des rôles (<em>administrateur</em>, <em>utilisateur_normal</em>,
+							<em>referent</em>) et messagerie interne. Le projet devait respecter une architecture
+							<strong>MVC</strong> propre en PHP, s'appuyer sur une base de données
+							<strong>MariaDB</strong> normalisée et être validé par des tests unitaires
+							<strong>PHPUnit</strong>.
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>2. Méthodes de travail &amp; résultats</h2>
+						<p>
+							Nous avons appliqué la méthode agile <strong>Scrum</strong> (sprints réguliers, répartition
+							des tâches, revues d'avancement) et un processus <strong>Git</strong> structuré : branches
+							de travail dédiées par fonctionnalité, fusion par revues de code systématiques et
+							intégration continue des tests PHPUnit.
+						</p>
+					</section>
+				</div>
+
+				<section class="section-block">
+					<h2>3. Traces & preuves de réalisation commentées</h2>
+					<div style="display:flex;flex-direction:column;gap:1.5rem;margin-top:1rem;">
+						<article class="card proof-row">
+							<img
+								src="../assets/img/alumni/schema-looping.png"
+								alt="Schéma Looping de la base de données MariaDB du projet Alumni"
+							>
+							<div class="proof-row-content">
+								<h3>Base de données MariaDB — Schéma Looping</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Modélisation conceptuelle et logique (MCD/MLD) réalisée sous Looping pour structurer
+									les utilisateurs, les rôles, l'héritage et les relations avec contraintes
+									d'intégrité référentielle.
+								</p>
+							</div>
+						</article>
+
+						<article class="card proof-row reverse">
+							<img
+								src="../assets/img/alumni/architecture-mvc.png"
+								alt="Arborescence MVC et PSR-4 du projet Alumni"
+							>
+							<div class="proof-row-content">
+								<h3>Architecture MVC — Arborescence du projet</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Organisation modulaire en PHP orienté objet (autoloader PSR-4) séparant clairement
+									les <strong>Contrôleurs</strong>, les <strong>Modèles</strong>
+									(<code>DataObject</code> et pattern <code>Repository</code>), les
+									<strong>Vues</strong>, les utilitaires (<code>Lib</code>) et la suite de tests
+									<strong>PHPUnit</strong>.
+								</p>
+							</div>
+						</article>
+					</div>
+				</section>
+				<div class="section-block grid-2">
+					<section class="card">
+						<h2>4. Ma contribution personnelle</h2>
+						<p>
+							Au sein de l'équipe de 6 personnes, j'ai contribué au développement PHP/MariaDB, à
+							l'organisation du workflow Git (branches et revues de code), à la gestion des rôles
+							utilisateurs et à la mise en place des tests unitaires sous PHPUnit pour sécuriser les
+							évolutions du projet.
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>5. Apprentissages techniques &amp; humains</h2>
+						<p><strong>Plan technique :</strong> Architecture MVC en PHP, modélisation relationnelle MariaDB
+							sous Looping, sécurisation des requêtes (PDO), tests unitaires PHPUnit et pratiques Git
+							avancées.</p>
+						<p style="margin-top:0.75rem;"><strong>Plan humain :</strong> Travail collaboratif en équipe de
+							6 sous Scrum, respect des revues de code, résolution de conflits Git et communication
+							efficace lors des sprints.</p>
+					</section>
+				</div>
+
+				<div
+					style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin-top:2.5rem;"
+				>
+					<div style="justify-self:start;">
+						<a href="watchlog.html" class="btn btn-outline">← Projet précédent : WatchLog</a>
+					</div>
+					<a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+					<div></div>
+				</div>
+
+			</div>
+		</main>
+
+		<div id="footer-container"></div>
+
+
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>WatchLog | Yanis — Portfolio BUT Informatique</title>
+		<link rel="stylesheet" href="../assets/css/style.css">
+	</head>
+
+	<body>
+		<div id="header-container"></div>
+
+		<main>
+			<div class="container">
+
+				<nav class="breadcrumb">
+					<a href="../index.html">Accueil</a> ›
+					<a href="../realisations.html">Réalisations</a> ›
+					<span>WatchLog</span>
+				</nav>
+
+				<div class="page-header">
+					<span class="eyebrow">Projet Personnel • Application Web Full-Stack</span>
+					<h1>WatchLog</h1>
+					<div class="meta-strip">
+						<div class="meta-box">
+							<div class="meta-label">Cadre</div>
+							<div class="meta-value">Projet personnel (autodidacte)</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Organisation</div>
+							<div class="meta-value">Individuel</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Période</div>
+							<div class="meta-value">2026 (En évolution)</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Technologies</div>
+							<div class="meta-value">React, TypeScript, PHP, API REST</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="grid-2">
+					<section class="card">
+						<h2>1. Contexte &amp; objectifs du projet</h2>
+						<p>
+							<strong>WatchLog</strong> est une application web personnelle conçue pour cataloguer, suivre
+							et noter mes films, séries, saisons et OVA. L'objectif était double : créer un outil utile
+							au quotidien et apprendre en autonomie des technologies web modernes non encore abordées en
+							cours (<strong>React</strong>, <strong>TypeScript</strong> et création d'une <strong>API en
+							PHP</strong>).
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>2. Méthodes de travail &amp; architecture</h2>
+						<p>
+							J'ai organisé le projet selon une <strong>architecture en plusieurs couches</strong>
+							séparant clairement le frontend (React &amp; TypeScript) et le backend (API REST en PHP avec
+							Laravel et base MySQL). L'application intègre également un <strong>système
+							d'identification</strong> complet pour sécuriser l'accès aux listes et notes de chaque
+							utilisateur.
+						</p>
+					</section>
+				</div>
+
+				<section class="section-block">
+					<h2>3. Traces & preuves de réalisation commentées</h2>
+					<div style="display:flex;flex-direction:column;gap:1.5rem;margin-top:1rem;">
+						<article class="card proof-row">
+							<img
+								src="../assets/img/watchlog/architecture.png"
+								alt="Capture de l'architecture des dossiers multicouche de WatchLog"
+							>
+							<div class="proof-row-content">
+								<h3>Architecture des dossiers multicouche</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Découpage net entre la couche présentation (composants React / TypeScript), la
+									couche API / contrôleurs PHP et la couche d'accès aux données (modèles et base
+									relationnelle).
+								</p>
+							</div>
+						</article>
+
+						<article class="card proof-row reverse">
+							<img
+								src="../assets/img/watchlog/auth-login.png"
+								alt="Extrait de code PHP Laravel de la méthode login de WatchLog"
+							>
+							<div class="proof-row-content">
+								<h3>API REST & Authentification sécurisée</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Méthode de connexion côté backend PHP (Laravel) intégrant la validation des champs,
+									la vérification des identifiants avec retour HTTP <code>401</code> en cas d'échec,
+									la régénération de session pour limiter les risques de fixation et une réponse JSON
+									typée pour le frontend React.
+								</p>
+							</div>
+						</article>
+					</div>
+				</section>
+				<div class="section-block grid-2">
+					<section class="card">
+						<h2>4. Ma contribution personnelle</h2>
+						<p>
+							Projet conçu et développé intégralement en autonomie : choix de la stack technique,
+							conception de l'architecture en couches, développement du frontend React/TypeScript,
+							création de l'API PHP, mise en place du système d'identification et déploiement en ligne.
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>5. Apprentissages techniques &amp; humains</h2>
+						<p><strong>Plan technique :</strong> Découverte et mise en pratique de React et TypeScript,
+							conception d'une API REST en PHP, structuration multicouche d'une application full-stack et
+							authentification utilisateur.</p>
+						<p style="margin-top:0.75rem;"><strong>Plan humain :</strong> Autonomie, capacité à lire la
+							documentation technique en anglais, persévérance dans le débogage et gestion de projet de
+							bout en bout.</p>
+					</section>
+				</div>
+
+				<div
+					style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin-top:2.5rem;"
+				>
+					<div style="justify-self:start;">
+						<a href="dominion.html" class="btn btn-outline">← Projet précédent : Dominion</a>
+					</div>
+					<a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+					<div style="justify-self:end;">
+						<a href="alumni.html" class="btn btn-primary">Projet suivant : Alumni →</a>
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		<div id="footer-container"></div>
+
+		
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>

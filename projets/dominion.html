@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Dominion | Yanis — Portfolio BUT Informatique</title>
+		<link rel="stylesheet" href="../assets/css/style.css">
+	</head>
+
+	<body>
+		<div id="header-container"></div>
+
+		<main>
+			<div class="container">
+				<div class="page-header">
+					<h1>Jeu de plateau Dominion Seaside</h1>
+
+					<div class="meta-strip">
+						<div class="meta-box">
+							<div class="meta-label">Cadre</div>
+							<div class="meta-value">Projet Universitaire du Semestre 2</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Organisation</div>
+							<div class="meta-value">Binôme</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Période</div>
+							<div class="meta-value">Mars - Juin 2026</div>
+						</div>
+						<div class="meta-box">
+							<div class="meta-label">Technologies</div>
+							<div class="meta-value">Java, JavaFX, JUnit, Maven, Git, SceneBuilder</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="grid-2">
+					<section class="card">
+						<h2>1. Contexte &amp; contraintes du projet</h2>
+						<p>
+							Ce projet académique consistait à développer une adaptation numérique du jeu de cartes de
+							deck-building <strong>Dominion</strong> ainsi qu'une de ses extensions,
+							<strong>Seaside</strong>.
+							La contrainte principale résidait dans le respect rigoureux des règles et des interactions
+							complexes
+							entre les différents types de cartes et leurs effets, ainsi que dans la séparation nette
+							entre la logique métier et l'interface graphique.
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>2. Méthodes de travail &amp; résultats</h2>
+						<p>
+							Nous avons travaillé avec la méthode <strong>TDD (Test-Driven Development)</strong> avec
+							le framework <strong>JUnit</strong> : chaque règle du tour par tour et chaque effet de
+							carte était d'abord formalisé sous forme de tests unitaires avant d'être implémenté.
+							Une fois le moteur validé, nous avons conçu une interface graphique <strong>JavaFX</strong>
+							reposant
+							sur une architecture événementielle et des bindings dynamiques.
+						</p>
+					</section>
+				</div>
+
+				<section class="section-block">
+					<h2>3. Traces & preuves de réalisation commentées</h2>
+					<div style="display:flex;flex-direction:column;gap:1.5rem;margin-top:1rem;">
+						<article class="card proof-row">
+							<img
+								src="../assets/img/dominion/tests-junit.png"
+								alt="Capture des tests unitaires JUnit passés pour Dominion"
+							>
+							<div class="proof-row-content">
+								<h3>TDD — Tests unitaires JUnit</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Validation automatisée de la logique métier et des effets de cartes (62 tests passés
+									sous JUnit). Chaque fonctionnalité est sécurisée par des tests unitaires empêchant
+									les régressions.
+								</p>
+							</div>
+						</article>
+
+						<article class="card proof-row reverse">
+							<img
+								src="../assets/img/dominion/interface.png"
+								alt="Capture de l'interface graphique JavaFX du jeu Dominion"
+							>
+							<div class="proof-row-content">
+								<h3>IHM JavaFX événementielle</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Interface graphique réactive basée sur les événements utilisateur (clics, sélections
+									de cartes) et la synchronisation automatique avec l'état du jeu.
+								</p>
+							</div>
+						</article>
+
+						<article class="card proof-row">
+							<img
+								src="../assets/img/dominion/code-metier.png"
+								alt="Extrait de code Java de la logique métier de Dominion"
+							>
+							<div class="proof-row-content">
+								<h3>Logique métier & tour par tour</h3>
+								<p style="color:var(--text-muted);margin-top:0.5rem;">
+									Gestion des phases de jeu (action, achat, ajustement) et implémentation
+									polymorphique des effets de cartes de base et de l'extension (exemple de la classe
+									<code>Blockade</code>).
+								</p>
+							</div>
+						</article>
+					</div>
+				</section>
+				<div class="section-block grid-2">
+					<section class="card">
+						<h2>4. Ma contribution personnelle</h2>
+						<p>
+							En binôme, j'ai participé à la conception orientée objet des piles de cartes (pioche, main,
+							défausse, rebut), à la gestion du déroulement tour par tour des joueurs, à l'implémentation
+							de plusieurs effets de cartes ainsi qu'à la rédaction et validation des tests unitaires sous
+							JUnit.
+						</p>
+					</section>
+
+					<section class="card">
+						<h2>5. Apprentissages techniques &amp; humains</h2>
+						<p><strong>Plan technique :</strong> Maîtrise de la POO en Java (héritage, polymorphisme),
+							pratique concrète du TDD avec JUnit 5, gestion de projet Maven et développement d'IHM
+							événementielles en JavaFX.</p>
+						<p style="margin-top:0.75rem;"><strong>Plan humain :</strong> Collaboration en binôme,
+							répartition claire des tâches entre moteur métier et interface, et rigueur dans la recherche
+							de cas limites.</p>
+					</section>
+				</div>
+
+				<div
+					style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;margin-top:2.5rem;"
+				>
+					<div></div>
+					<a href="../realisations.html" class="btn btn-outline">Toutes les réalisations</a>
+					<div style="justify-self:end;">
+						<a href="watchlog.html" class="btn btn-primary">Projet suivant : WatchLog →</a>
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		<div id="footer-container"></div>
+
+		
+		<script src="../assets/js/main.js"></script>
+	</body>
+</html>
